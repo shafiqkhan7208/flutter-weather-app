@@ -53,13 +53,13 @@ Built by **Muhammad Shafiq** — Flutter app developer and BS Software Engineeri
    flutter pub get
    ```
 
-3. Add your OpenWeatherMap API key. Open `lib/weather_service.dart` and replace the placeholder on the `apiKey` line:
+3. Add your OpenWeatherMap API key. Copy `lib/api_key.example.dart`, rename the copy to `lib/api_key.dart`, and paste your key between the quotes:
 
    ```dart
-   static const String apiKey = 'PASTE_YOUR_API_KEY_HERE';
+   const String openWeatherApiKey = 'PASTE_YOUR_API_KEY_HERE';
    ```
 
-   > Never commit your real API key to a public repository.
+   > `lib/api_key.dart` is listed in `.gitignore`, so your real key is never uploaded to GitHub.
 
 4. Run the app:
 
@@ -75,6 +75,7 @@ lib/
 ├── homepage.dart          # Home screen, both designs, charts
 ├── city_search_page.dart  # Live city search with suggestions
 ├── weather_service.dart   # OpenWeatherMap API calls
+├── api_key.example.dart   # API key format (copy to api_key.dart)
 ├── weather_model.dart     # Weather data models
 ├── weather_icon.dart      # Custom code-drawn weather icons
 ├── onboarding_page.dart   # First-launch onboarding
